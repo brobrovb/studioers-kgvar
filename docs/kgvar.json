@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T11:20:09+03:00",
-  "date": "2026-12-06",
+  "updated_at": "2026-12-07T12:08:05+03:00",
+  "date": "2026-12-07",
   "timezone": "Europe/Istanbul",
-  "scan_until": "2026-12-08",
+  "scan_until": "2026-12-09",
   "source": "open-matchday public CSV data",
   "source_url": "https://github.com/oladeeayo/open-matchday",
   "notice": "Aday puanı olasılık veya garanti değildir. İstatistikler aday maç tarihinden önceki tamamlanmış karşılaşmalardan hesaplanır. Başlamış ve tamamlanmış maçlar listelenmez.",
@@ -57,58 +57,12 @@
       }
     },
     {
-      "date": "2026-12-06",
-      "time": "13:00",
-      "home": "Buriram",
-      "away": "Port FC",
-      "league": "THA_1_thai-league-1",
-      "score": 85,
-      "selection_level": "strong",
-      "selection_label": "GÜÇLÜ ADAY",
-      "home_form": {
-        "played": 8,
-        "btts": 6,
-        "rate": 0.75,
-        "scored_rate": 1.0,
-        "conceded_rate": 0.75,
-        "avg_scored": 2.25,
-        "avg_conceded": 1.12
-      },
-      "away_form": {
-        "played": 8,
-        "btts": 7,
-        "rate": 0.875,
-        "scored_rate": 1.0,
-        "conceded_rate": 0.875,
-        "avg_scored": 2.0,
-        "avg_conceded": 1.12
-      },
-      "home_home_form": {
-        "played": 3,
-        "btts": 3,
-        "rate": 1.0,
-        "scored_rate": 1.0,
-        "conceded_rate": 1.0,
-        "avg_scored": 2.0,
-        "avg_conceded": 2.0
-      },
-      "away_away_form": {
-        "played": 3,
-        "btts": 2,
-        "rate": 0.667,
-        "scored_rate": 1.0,
-        "conceded_rate": 0.667,
-        "avg_scored": 1.67,
-        "avg_conceded": 1.0
-      }
-    },
-    {
       "date": "2026-12-08",
       "time": "20:45",
       "home": "South Shields",
       "away": "Scarborough",
       "league": "ENG_6_national-league-north",
-      "score": 85,
+      "score": 84,
       "selection_level": "strong",
       "selection_label": "GÜÇLÜ ADAY",
       "home_form": {
@@ -139,28 +93,74 @@
         "avg_conceded": 1.0
       },
       "away_away_form": {
-        "played": 6,
+        "played": 5,
+        "btts": 3,
+        "rate": 0.6,
+        "scored_rate": 0.8,
+        "conceded_rate": 0.8,
+        "avg_scored": 1.0,
+        "avg_conceded": 1.8
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "time": "20:45",
+      "home": "Brackley Town",
+      "away": "AFC Telford",
+      "league": "ENG_6_national-league-north",
+      "score": 79,
+      "selection_level": "strong",
+      "selection_label": "GÜÇLÜ ADAY",
+      "home_form": {
+        "played": 10,
+        "btts": 7,
+        "rate": 0.7,
+        "scored_rate": 0.8,
+        "conceded_rate": 0.9,
+        "avg_scored": 1.5,
+        "avg_conceded": 1.4
+      },
+      "away_form": {
+        "played": 10,
+        "btts": 8,
+        "rate": 0.8,
+        "scored_rate": 1.0,
+        "conceded_rate": 0.8,
+        "avg_scored": 1.9,
+        "avg_conceded": 1.1
+      },
+      "home_home_form": {
+        "played": 5,
+        "btts": 3,
+        "rate": 0.6,
+        "scored_rate": 0.6,
+        "conceded_rate": 1.0,
+        "avg_scored": 1.4,
+        "avg_conceded": 1.4
+      },
+      "away_away_form": {
+        "played": 5,
         "btts": 4,
-        "rate": 0.667,
-        "scored_rate": 0.833,
-        "conceded_rate": 0.833,
-        "avg_scored": 1.17,
-        "avg_conceded": 1.83
+        "rate": 0.8,
+        "scored_rate": 1.0,
+        "conceded_rate": 0.8,
+        "avg_scored": 2.2,
+        "avg_conceded": 1.2
       }
     }
   ],
   "diagnostics": {
     "competitions_discovered": 101,
-    "matches_parsed": 23047,
-    "upcoming_fixtures": 252,
+    "matches_parsed": 23004,
+    "upcoming_fixtures": 141,
     "scan_days": 3,
     "rejected_candidates": {
-      "insufficient_history": 11,
-      "weak_btts": 168,
-      "weak_scoring": 5,
-      "weak_conceding": 10,
-      "weak_venue_form": 15,
-      "below_score_threshold": 26
+      "insufficient_history": 12,
+      "weak_btts": 93,
+      "weak_scoring": 2,
+      "weak_conceding": 4,
+      "weak_venue_form": 7,
+      "below_score_threshold": 15
     },
     "source_errors_count": 0,
     "source_errors_sample": []
