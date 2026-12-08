@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T12:08:05+03:00",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-08T14:24:25+03:00",
+  "date": "2026-12-08",
   "timezone": "Europe/Istanbul",
-  "scan_until": "2026-12-09",
+  "scan_until": "2026-12-10",
   "source": "open-matchday public CSV data",
   "source_url": "https://github.com/oladeeayo/open-matchday",
   "notice": "Aday puanı olasılık veya garanti değildir. İstatistikler aday maç tarihinden önceki tamamlanmış karşılaşmalardan hesaplanır. Başlamış ve tamamlanmış maçlar listelenmez.",
@@ -103,64 +103,64 @@
       }
     },
     {
-      "date": "2026-12-08",
-      "time": "20:45",
-      "home": "Brackley Town",
-      "away": "AFC Telford",
-      "league": "ENG_6_national-league-north",
-      "score": 79,
+      "date": "2026-12-10",
+      "time": "13:00",
+      "home": "Persijap Jepara",
+      "away": "Persita",
+      "league": "IDN_1_liga-1",
+      "score": 80,
       "selection_level": "strong",
       "selection_label": "GÜÇLÜ ADAY",
       "home_form": {
         "played": 10,
         "btts": 7,
         "rate": 0.7,
-        "scored_rate": 0.8,
-        "conceded_rate": 0.9,
-        "avg_scored": 1.5,
-        "avg_conceded": 1.4
+        "scored_rate": 0.7,
+        "conceded_rate": 1.0,
+        "avg_scored": 0.8,
+        "avg_conceded": 2.2
       },
       "away_form": {
         "played": 10,
         "btts": 8,
         "rate": 0.8,
-        "scored_rate": 1.0,
-        "conceded_rate": 0.8,
-        "avg_scored": 1.9,
-        "avg_conceded": 1.1
-      },
-      "home_home_form": {
-        "played": 5,
-        "btts": 3,
-        "rate": 0.6,
-        "scored_rate": 0.6,
-        "conceded_rate": 1.0,
-        "avg_scored": 1.4,
+        "scored_rate": 0.9,
+        "conceded_rate": 0.9,
+        "avg_scored": 2.1,
         "avg_conceded": 1.4
       },
-      "away_away_form": {
-        "played": 5,
+      "home_home_form": {
+        "played": 6,
         "btts": 4,
-        "rate": 0.8,
+        "rate": 0.667,
+        "scored_rate": 0.667,
+        "conceded_rate": 1.0,
+        "avg_scored": 0.83,
+        "avg_conceded": 1.83
+      },
+      "away_away_form": {
+        "played": 6,
+        "btts": 5,
+        "rate": 0.833,
         "scored_rate": 1.0,
-        "conceded_rate": 0.8,
-        "avg_scored": 2.2,
-        "avg_conceded": 1.2
+        "conceded_rate": 0.833,
+        "avg_scored": 2.33,
+        "avg_conceded": 1.5
       }
     }
   ],
   "diagnostics": {
     "competitions_discovered": 101,
-    "matches_parsed": 23004,
-    "upcoming_fixtures": 141,
+    "matches_parsed": 23028,
+    "upcoming_fixtures": 147,
     "scan_days": 3,
     "rejected_candidates": {
-      "insufficient_history": 12,
-      "weak_btts": 93,
+      "insufficient_history": 36,
+      "weak_btts": 83,
       "weak_scoring": 2,
-      "weak_conceding": 4,
-      "weak_venue_form": 7,
-      "below_score_threshold": 15
+      "weak_conceding": 3,
+      "weak_venue_form": 6,
+      "below_score_threshold": 10
     },
     "source_errors_count": 0,
     "source_errors_sample": []
