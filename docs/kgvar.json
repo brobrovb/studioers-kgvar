@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-10T17:54:02+03:00",
-  "date": "2026-12-10",
+  "updated_at": "2026-12-11T18:53:40+03:00",
+  "date": "2026-12-11",
   "timezone": "Europe/Istanbul",
-  "scan_until": "2026-12-12",
+  "scan_until": "2026-12-13",
   "source": "open-matchday public CSV data",
   "source_url": "https://github.com/oladeeayo/open-matchday",
   "notice": "Aday puanı olasılık veya garanti değildir. İstatistikler aday maç tarihinden önceki tamamlanmış karşılaşmalardan hesaplanır. Başlamış ve tamamlanmış maçlar listelenmez.",
@@ -10,6 +10,98 @@
   "strong_count": 3,
   "watch_count": 0,
   "candidates": [
+    {
+      "date": "2026-12-13",
+      "time": "17:00",
+      "home": "Brann",
+      "away": "Aalesund",
+      "league": "NOR_1_eliteserien",
+      "score": 90,
+      "selection_level": "strong",
+      "selection_label": "GÜÇLÜ ADAY",
+      "home_form": {
+        "played": 10,
+        "btts": 8,
+        "rate": 0.8,
+        "scored_rate": 1.0,
+        "conceded_rate": 0.8,
+        "avg_scored": 2.2,
+        "avg_conceded": 1.9
+      },
+      "away_form": {
+        "played": 10,
+        "btts": 10,
+        "rate": 1.0,
+        "scored_rate": 1.0,
+        "conceded_rate": 1.0,
+        "avg_scored": 2.1,
+        "avg_conceded": 2.7
+      },
+      "home_home_form": {
+        "played": 9,
+        "btts": 5,
+        "rate": 0.556,
+        "scored_rate": 0.889,
+        "conceded_rate": 0.667,
+        "avg_scored": 1.67,
+        "avg_conceded": 1.33
+      },
+      "away_away_form": {
+        "played": 7,
+        "btts": 7,
+        "rate": 1.0,
+        "scored_rate": 1.0,
+        "conceded_rate": 1.0,
+        "avg_scored": 2.0,
+        "avg_conceded": 2.14
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "time": "17:00",
+      "home": "Fredrikstad",
+      "away": "Molde",
+      "league": "NOR_1_eliteserien",
+      "score": 90,
+      "selection_level": "strong",
+      "selection_label": "GÜÇLÜ ADAY",
+      "home_form": {
+        "played": 10,
+        "btts": 8,
+        "rate": 0.8,
+        "scored_rate": 0.8,
+        "conceded_rate": 0.9,
+        "avg_scored": 1.3,
+        "avg_conceded": 2.1
+      },
+      "away_form": {
+        "played": 10,
+        "btts": 10,
+        "rate": 1.0,
+        "scored_rate": 1.0,
+        "conceded_rate": 1.0,
+        "avg_scored": 3.2,
+        "avg_conceded": 2.6
+      },
+      "home_home_form": {
+        "played": 7,
+        "btts": 5,
+        "rate": 0.714,
+        "scored_rate": 0.857,
+        "conceded_rate": 0.857,
+        "avg_scored": 1.43,
+        "avg_conceded": 1.71
+      },
+      "away_away_form": {
+        "played": 6,
+        "btts": 6,
+        "rate": 1.0,
+        "scored_rate": 1.0,
+        "conceded_rate": 1.0,
+        "avg_scored": 3.17,
+        "avg_conceded": 2.67
+      }
+    },
     {
       "date": "2026-12-12",
       "time": "13:00",
@@ -55,112 +147,20 @@
         "avg_scored": 2.25,
         "avg_conceded": 1.5
       }
-    },
-    {
-      "date": "2026-12-12",
-      "time": "18:30",
-      "home": "Málaga CF",
-      "away": "FC Barcelona",
-      "league": "ESP_1_la-liga",
-      "score": 85,
-      "selection_level": "strong",
-      "selection_label": "GÜÇLÜ ADAY",
-      "home_form": {
-        "played": 10,
-        "btts": 7,
-        "rate": 0.7,
-        "scored_rate": 0.9,
-        "conceded_rate": 0.8,
-        "avg_scored": 1.5,
-        "avg_conceded": 2.2
-      },
-      "away_form": {
-        "played": 10,
-        "btts": 9,
-        "rate": 0.9,
-        "scored_rate": 1.0,
-        "conceded_rate": 0.9,
-        "avg_scored": 3.2,
-        "avg_conceded": 1.1
-      },
-      "home_home_form": {
-        "played": 7,
-        "btts": 6,
-        "rate": 0.857,
-        "scored_rate": 0.857,
-        "conceded_rate": 0.857,
-        "avg_scored": 1.29,
-        "avg_conceded": 2.29
-      },
-      "away_away_form": {
-        "played": 10,
-        "btts": 8,
-        "rate": 0.8,
-        "scored_rate": 1.0,
-        "conceded_rate": 0.8,
-        "avg_scored": 3.9,
-        "avg_conceded": 1.3
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "time": "17:30",
-      "home": "Motor Lublin",
-      "away": "Widzew Lodz",
-      "league": "POL_1_ekstraklasa",
-      "score": 84,
-      "selection_level": "strong",
-      "selection_label": "GÜÇLÜ ADAY",
-      "home_form": {
-        "played": 10,
-        "btts": 9,
-        "rate": 0.9,
-        "scored_rate": 0.9,
-        "conceded_rate": 0.9,
-        "avg_scored": 1.8,
-        "avg_conceded": 1.6
-      },
-      "away_form": {
-        "played": 10,
-        "btts": 7,
-        "rate": 0.7,
-        "scored_rate": 0.9,
-        "conceded_rate": 0.7,
-        "avg_scored": 1.4,
-        "avg_conceded": 1.5
-      },
-      "home_home_form": {
-        "played": 6,
-        "btts": 5,
-        "rate": 0.833,
-        "scored_rate": 0.833,
-        "conceded_rate": 0.833,
-        "avg_scored": 2.0,
-        "avg_conceded": 1.83
-      },
-      "away_away_form": {
-        "played": 5,
-        "btts": 5,
-        "rate": 1.0,
-        "scored_rate": 1.0,
-        "conceded_rate": 1.0,
-        "avg_scored": 1.2,
-        "avg_conceded": 2.4
-      }
     }
   ],
   "diagnostics": {
     "competitions_discovered": 101,
-    "matches_parsed": 23032,
-    "upcoming_fixtures": 295,
+    "matches_parsed": 23033,
+    "upcoming_fixtures": 382,
     "scan_days": 3,
     "rejected_candidates": {
-      "insufficient_history": 38,
-      "weak_btts": 184,
-      "weak_scoring": 5,
-      "weak_conceding": 8,
-      "weak_venue_form": 9,
-      "below_score_threshold": 25
+      "insufficient_history": 23,
+      "weak_btts": 252,
+      "weak_scoring": 15,
+      "weak_conceding": 10,
+      "weak_venue_form": 11,
+      "below_score_threshold": 35
     },
     "source_errors_count": 0,
     "source_errors_sample": []
