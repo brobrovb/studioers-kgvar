@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T18:53:40+03:00",
-  "date": "2026-12-11",
+  "updated_at": "2026-12-12T18:09:35+03:00",
+  "date": "2026-12-12",
   "timezone": "Europe/Istanbul",
-  "scan_until": "2026-12-13",
+  "scan_until": "2026-12-14",
   "source": "open-matchday public CSV data",
   "source_url": "https://github.com/oladeeayo/open-matchday",
   "notice": "Aday puanı olasılık veya garanti değildir. İstatistikler aday maç tarihinden önceki tamamlanmış karşılaşmalardan hesaplanır. Başlamış ve tamamlanmış maçlar listelenmez.",
@@ -103,64 +103,64 @@
       }
     },
     {
-      "date": "2026-12-12",
-      "time": "13:00",
-      "home": "Port FC",
-      "away": "Ratchaburi",
-      "league": "THA_1_thai-league-1",
-      "score": 88,
+      "date": "2026-12-13",
+      "time": "14:45",
+      "home": "Cracovia",
+      "away": "Lech Poznan",
+      "league": "POL_1_ekstraklasa",
+      "score": 87,
       "selection_level": "strong",
       "selection_label": "GÜÇLÜ ADAY",
       "home_form": {
-        "played": 9,
-        "btts": 8,
-        "rate": 0.889,
+        "played": 10,
+        "btts": 9,
+        "rate": 0.9,
         "scored_rate": 1.0,
-        "conceded_rate": 0.889,
-        "avg_scored": 1.89,
-        "avg_conceded": 1.11
+        "conceded_rate": 0.9,
+        "avg_scored": 1.7,
+        "avg_conceded": 1.7
       },
       "away_form": {
         "played": 10,
-        "btts": 7,
-        "rate": 0.7,
+        "btts": 8,
+        "rate": 0.8,
         "scored_rate": 0.9,
-        "conceded_rate": 0.8,
-        "avg_scored": 2.0,
-        "avg_conceded": 1.3
+        "conceded_rate": 0.9,
+        "avg_scored": 1.6,
+        "avg_conceded": 1.6
       },
       "home_home_form": {
-        "played": 5,
+        "played": 6,
         "btts": 5,
-        "rate": 1.0,
-        "scored_rate": 1.0,
+        "rate": 0.833,
+        "scored_rate": 0.833,
         "conceded_rate": 1.0,
-        "avg_scored": 2.2,
-        "avg_conceded": 1.2
+        "avg_scored": 1.83,
+        "avg_conceded": 1.17
       },
       "away_away_form": {
-        "played": 4,
-        "btts": 4,
-        "rate": 1.0,
-        "scored_rate": 1.0,
-        "conceded_rate": 1.0,
-        "avg_scored": 2.25,
-        "avg_conceded": 1.5
+        "played": 8,
+        "btts": 6,
+        "rate": 0.75,
+        "scored_rate": 0.875,
+        "conceded_rate": 0.875,
+        "avg_scored": 1.62,
+        "avg_conceded": 1.88
       }
     }
   ],
   "diagnostics": {
-    "competitions_discovered": 101,
-    "matches_parsed": 23033,
-    "upcoming_fixtures": 382,
+    "competitions_discovered": 131,
+    "matches_parsed": 28350,
+    "upcoming_fixtures": 355,
     "scan_days": 3,
     "rejected_candidates": {
-      "insufficient_history": 23,
-      "weak_btts": 252,
-      "weak_scoring": 15,
-      "weak_conceding": 10,
-      "weak_venue_form": 11,
-      "below_score_threshold": 35
+      "insufficient_history": 20,
+      "weak_btts": 260,
+      "weak_scoring": 14,
+      "weak_conceding": 6,
+      "weak_venue_form": 5,
+      "below_score_threshold": 25
     },
     "source_errors_count": 0,
     "source_errors_sample": []
