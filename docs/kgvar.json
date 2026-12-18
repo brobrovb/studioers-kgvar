@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T09:43:50+03:00",
-  "date": "2026-12-17",
+  "updated_at": "2026-12-18T08:58:52+03:00",
+  "date": "2026-12-18",
   "timezone": "Europe/Istanbul",
-  "scan_until": "2026-12-19",
+  "scan_until": "2026-12-20",
   "source": "open-matchday public CSV data",
   "source_url": "https://github.com/oladeeayo/open-matchday",
   "notice": "Aday puanı olasılık veya garanti değildir. İstatistikler aday maç tarihinden önceki tamamlanmış karşılaşmalardan hesaplanır. Başlamış ve tamamlanmış maçlar listelenmez.",
@@ -151,16 +151,16 @@
   ],
   "diagnostics": {
     "competitions_discovered": 147,
-    "matches_parsed": 30963,
-    "upcoming_fixtures": 446,
+    "matches_parsed": 30969,
+    "upcoming_fixtures": 650,
     "scan_days": 3,
     "rejected_candidates": {
-      "insufficient_history": 51,
-      "weak_btts": 279,
-      "weak_scoring": 9,
-      "weak_conceding": 14,
-      "weak_venue_form": 23,
-      "below_score_threshold": 30
+      "insufficient_history": 49,
+      "weak_btts": 441,
+      "weak_scoring": 12,
+      "weak_conceding": 16,
+      "weak_venue_form": 31,
+      "below_score_threshold": 47
     },
     "source_errors_count": 0,
     "source_errors_sample": []
