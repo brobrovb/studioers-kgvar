@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T08:48:02+03:00",
-  "date": "2026-12-19",
+  "updated_at": "2026-12-20T08:45:15+03:00",
+  "date": "2026-12-20",
   "timezone": "Europe/Istanbul",
-  "scan_until": "2026-12-21",
+  "scan_until": "2026-12-22",
   "source": "open-matchday public CSV data",
   "source_url": "https://github.com/oladeeayo/open-matchday",
   "notice": "Aday puanı olasılık veya garanti değildir. İstatistikler aday maç tarihinden önceki tamamlanmış karşılaşmalardan hesaplanır. Başlamış ve tamamlanmış maçlar listelenmez.",
@@ -10,6 +10,52 @@
   "strong_count": 3,
   "watch_count": 0,
   "candidates": [
+    {
+      "date": "2026-12-22",
+      "time": "14:00",
+      "home": "Bolton U21",
+      "away": "Wigan U21",
+      "league": "ENG_U21_professional-development-league",
+      "score": 88,
+      "selection_level": "strong",
+      "selection_label": "GÜÇLÜ ADAY",
+      "home_form": {
+        "played": 10,
+        "btts": 7,
+        "rate": 0.7,
+        "scored_rate": 0.9,
+        "conceded_rate": 0.8,
+        "avg_scored": 2.5,
+        "avg_conceded": 1.6
+      },
+      "away_form": {
+        "played": 10,
+        "btts": 10,
+        "rate": 1.0,
+        "scored_rate": 1.0,
+        "conceded_rate": 1.0,
+        "avg_scored": 2.8,
+        "avg_conceded": 2.6
+      },
+      "home_home_form": {
+        "played": 4,
+        "btts": 3,
+        "rate": 0.75,
+        "scored_rate": 1.0,
+        "conceded_rate": 0.75,
+        "avg_scored": 3.75,
+        "avg_conceded": 2.0
+      },
+      "away_away_form": {
+        "played": 5,
+        "btts": 5,
+        "rate": 1.0,
+        "scored_rate": 1.0,
+        "conceded_rate": 1.0,
+        "avg_scored": 2.2,
+        "avg_conceded": 2.4
+      }
+    },
     {
       "date": "2026-12-20",
       "time": "14:30",
@@ -101,66 +147,20 @@
         "avg_scored": 1.2,
         "avg_conceded": 2.4
       }
-    },
-    {
-      "date": "2026-12-19",
-      "time": "16:00",
-      "home": "Peterborough Sports",
-      "away": "Leighton Town",
-      "league": "ENG_7_southern-league-premier-central",
-      "score": 84,
-      "selection_level": "strong",
-      "selection_label": "GÜÇLÜ ADAY",
-      "home_form": {
-        "played": 10,
-        "btts": 7,
-        "rate": 0.7,
-        "scored_rate": 0.8,
-        "conceded_rate": 0.8,
-        "avg_scored": 1.3,
-        "avg_conceded": 2.0
-      },
-      "away_form": {
-        "played": 10,
-        "btts": 9,
-        "rate": 0.9,
-        "scored_rate": 0.9,
-        "conceded_rate": 1.0,
-        "avg_scored": 1.9,
-        "avg_conceded": 2.3
-      },
-      "home_home_form": {
-        "played": 6,
-        "btts": 4,
-        "rate": 0.667,
-        "scored_rate": 0.667,
-        "conceded_rate": 0.833,
-        "avg_scored": 0.83,
-        "avg_conceded": 2.5
-      },
-      "away_away_form": {
-        "played": 5,
-        "btts": 5,
-        "rate": 1.0,
-        "scored_rate": 1.0,
-        "conceded_rate": 1.0,
-        "avg_scored": 2.0,
-        "avg_conceded": 2.2
-      }
     }
   ],
   "diagnostics": {
     "competitions_discovered": 147,
-    "matches_parsed": 31024,
-    "upcoming_fixtures": 582,
+    "matches_parsed": 31026,
+    "upcoming_fixtures": 297,
     "scan_days": 3,
     "rejected_candidates": {
-      "insufficient_history": 40,
-      "weak_btts": 409,
-      "weak_scoring": 9,
-      "weak_conceding": 13,
-      "weak_venue_form": 29,
-      "below_score_threshold": 40
+      "insufficient_history": 20,
+      "weak_btts": 216,
+      "weak_scoring": 3,
+      "weak_conceding": 7,
+      "weak_venue_form": 7,
+      "below_score_threshold": 22
     },
     "source_errors_count": 0,
     "source_errors_sample": []
