@@ -1,120 +1,166 @@
 {
-  "updated_at": "2026-12-23T09:40:58+03:00",
-  "date": "2026-12-23",
+  "updated_at": "2026-12-24T09:52:00+03:00",
+  "date": "2026-12-24",
   "timezone": "Europe/Istanbul",
-  "scan_until": "2026-12-25",
+  "scan_until": "2026-12-26",
   "source": "open-matchday public CSV data",
   "source_url": "https://github.com/oladeeayo/open-matchday",
   "notice": "Aday puanı olasılık veya garanti değildir. İstatistikler aday maç tarihinden önceki tamamlanmış karşılaşmalardan hesaplanır. Başlamış ve tamamlanmış maçlar listelenmez.",
-  "candidate_count": 2,
-  "strong_count": 2,
+  "candidate_count": 3,
+  "strong_count": 3,
   "watch_count": 0,
   "candidates": [
     {
-      "date": "2026-12-23",
-      "time": "16:35",
-      "home": "Ajman",
-      "away": "Al Wasl",
-      "league": "UAE_1_uae-league",
-      "score": 84,
+      "date": "2026-12-26",
+      "time": "16:00",
+      "home": "Warrington Rylands",
+      "away": "Warrington",
+      "league": "ENG_7_northern-premier-league",
+      "score": 91,
       "selection_level": "strong",
       "selection_label": "GÜÇLÜ ADAY",
       "home_form": {
         "played": 10,
-        "btts": 9,
-        "rate": 0.9,
-        "scored_rate": 0.9,
-        "conceded_rate": 1.0,
-        "avg_scored": 2.0,
-        "avg_conceded": 2.4
-      },
-      "away_form": {
-        "played": 10,
-        "btts": 7,
-        "rate": 0.7,
-        "scored_rate": 0.9,
-        "conceded_rate": 0.8,
-        "avg_scored": 2.2,
-        "avg_conceded": 1.2
-      },
-      "home_home_form": {
-        "played": 5,
-        "btts": 5,
+        "btts": 10,
         "rate": 1.0,
         "scored_rate": 1.0,
         "conceded_rate": 1.0,
+        "avg_scored": 3.0,
+        "avg_conceded": 1.8
+      },
+      "away_form": {
+        "played": 10,
+        "btts": 8,
+        "rate": 0.8,
+        "scored_rate": 0.9,
+        "conceded_rate": 0.9,
         "avg_scored": 1.8,
-        "avg_conceded": 2.2
+        "avg_conceded": 1.7
+      },
+      "home_home_form": {
+        "played": 7,
+        "btts": 7,
+        "rate": 1.0,
+        "scored_rate": 1.0,
+        "conceded_rate": 1.0,
+        "avg_scored": 3.29,
+        "avg_conceded": 1.57
       },
       "away_away_form": {
-        "played": 5,
-        "btts": 3,
-        "rate": 0.6,
-        "scored_rate": 1.0,
-        "conceded_rate": 0.6,
-        "avg_scored": 2.0,
-        "avg_conceded": 1.0
+        "played": 6,
+        "btts": 4,
+        "rate": 0.667,
+        "scored_rate": 0.833,
+        "conceded_rate": 0.833,
+        "avg_scored": 1.67,
+        "avg_conceded": 1.33
       }
     },
     {
-      "date": "2026-12-23",
-      "time": "13:00",
-      "home": "Uthai Thani",
-      "away": "Buriram",
-      "league": "THA_1_thai-league-1",
-      "score": 80,
+      "date": "2026-12-26",
+      "time": "15:00",
+      "home": "Ynyshir Albions",
+      "away": "Newport City",
+      "league": "WAL_3_cymru-south",
+      "score": 89,
       "selection_level": "strong",
       "selection_label": "GÜÇLÜ ADAY",
       "home_form": {
         "played": 10,
-        "btts": 7,
-        "rate": 0.7,
-        "scored_rate": 0.7,
+        "btts": 10,
+        "rate": 1.0,
+        "scored_rate": 1.0,
         "conceded_rate": 1.0,
-        "avg_scored": 1.4,
+        "avg_scored": 2.7,
         "avg_conceded": 1.9
       },
       "away_form": {
         "played": 10,
         "btts": 8,
         "rate": 0.8,
-        "scored_rate": 1.0,
-        "conceded_rate": 0.8,
-        "avg_scored": 2.2,
-        "avg_conceded": 1.1
+        "scored_rate": 0.8,
+        "conceded_rate": 0.9,
+        "avg_scored": 1.9,
+        "avg_conceded": 1.9
       },
       "home_home_form": {
+        "played": 6,
+        "btts": 6,
+        "rate": 1.0,
+        "scored_rate": 1.0,
+        "conceded_rate": 1.0,
+        "avg_scored": 3.17,
+        "avg_conceded": 1.83
+      },
+      "away_away_form": {
+        "played": 5,
+        "btts": 3,
+        "rate": 0.6,
+        "scored_rate": 0.6,
+        "conceded_rate": 0.8,
+        "avg_scored": 1.2,
+        "avg_conceded": 1.6
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "time": "15:00",
+      "home": "Llantwit Major",
+      "away": "Pontypridd",
+      "league": "WAL_3_cymru-south",
+      "score": 87,
+      "selection_level": "strong",
+      "selection_label": "GÜÇLÜ ADAY",
+      "home_form": {
+        "played": 10,
+        "btts": 9,
+        "rate": 0.9,
+        "scored_rate": 1.0,
+        "conceded_rate": 0.9,
+        "avg_scored": 1.6,
+        "avg_conceded": 2.2
+      },
+      "away_form": {
+        "played": 10,
+        "btts": 8,
+        "rate": 0.8,
+        "scored_rate": 0.9,
+        "conceded_rate": 0.9,
+        "avg_scored": 2.3,
+        "avg_conceded": 1.7
+      },
+      "home_home_form": {
+        "played": 5,
+        "btts": 4,
+        "rate": 0.8,
+        "scored_rate": 1.0,
+        "conceded_rate": 0.8,
+        "avg_scored": 1.4,
+        "avg_conceded": 2.2
+      },
+      "away_away_form": {
         "played": 6,
         "btts": 5,
         "rate": 0.833,
         "scored_rate": 0.833,
         "conceded_rate": 1.0,
-        "avg_scored": 1.67,
-        "avg_conceded": 1.83
-      },
-      "away_away_form": {
-        "played": 6,
-        "btts": 4,
-        "rate": 0.667,
-        "scored_rate": 1.0,
-        "conceded_rate": 0.667,
-        "avg_scored": 2.17,
-        "avg_conceded": 0.67
+        "avg_scored": 2.33,
+        "avg_conceded": 2.0
       }
     }
   ],
   "diagnostics": {
     "competitions_discovered": 150,
-    "matches_parsed": 32394,
-    "upcoming_fixtures": 65,
+    "matches_parsed": 32382,
+    "upcoming_fixtures": 206,
     "scan_days": 3,
     "rejected_candidates": {
-      "insufficient_history": 2,
-      "weak_btts": 52,
-      "weak_scoring": 1,
-      "weak_conceding": 2,
-      "weak_venue_form": 1,
-      "below_score_threshold": 5
+      "insufficient_history": 3,
+      "weak_btts": 138,
+      "weak_scoring": 5,
+      "weak_conceding": 3,
+      "weak_venue_form": 10,
+      "below_score_threshold": 21
     },
     "source_errors_count": 0,
     "source_errors_sample": []
