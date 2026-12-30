@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T10:46:19+03:00",
-  "date": "2026-12-29",
+  "updated_at": "2026-12-30T10:26:26+03:00",
+  "date": "2026-12-30",
   "timezone": "Europe/Istanbul",
-  "scan_until": "2026-12-31",
+  "scan_until": "2027-01-01",
   "source": "open-matchday public CSV data",
   "source_url": "https://github.com/oladeeayo/open-matchday",
   "notice": "Aday puanı olasılık veya garanti değildir. İstatistikler aday maç tarihinden önceki tamamlanmış karşılaşmalardan hesaplanır. Başlamış ve tamamlanmış maçlar listelenmez.",
@@ -10,98 +10,6 @@
   "strong_count": 3,
   "watch_count": 0,
   "candidates": [
-    {
-      "date": "2026-12-29",
-      "time": "20:45",
-      "home": "Newport County",
-      "away": "Shrewsbury Town",
-      "league": "ENG_4_league-two",
-      "score": 82,
-      "selection_level": "strong",
-      "selection_label": "GÜÇLÜ ADAY",
-      "home_form": {
-        "played": 10,
-        "btts": 7,
-        "rate": 0.7,
-        "scored_rate": 0.9,
-        "conceded_rate": 0.7,
-        "avg_scored": 1.9,
-        "avg_conceded": 1.4
-      },
-      "away_form": {
-        "played": 10,
-        "btts": 9,
-        "rate": 0.9,
-        "scored_rate": 0.9,
-        "conceded_rate": 1.0,
-        "avg_scored": 1.5,
-        "avg_conceded": 2.2
-      },
-      "home_home_form": {
-        "played": 10,
-        "btts": 7,
-        "rate": 0.7,
-        "scored_rate": 0.9,
-        "conceded_rate": 0.7,
-        "avg_scored": 1.8,
-        "avg_conceded": 1.0
-      },
-      "away_away_form": {
-        "played": 10,
-        "btts": 8,
-        "rate": 0.8,
-        "scored_rate": 0.8,
-        "conceded_rate": 1.0,
-        "avg_scored": 1.5,
-        "avg_conceded": 2.0
-      }
-    },
-    {
-      "date": "2026-12-29",
-      "time": "20:45",
-      "home": "Rochdale",
-      "away": "Salford City",
-      "league": "ENG_4_league-two",
-      "score": 81,
-      "selection_level": "strong",
-      "selection_label": "GÜÇLÜ ADAY",
-      "home_form": {
-        "played": 10,
-        "btts": 8,
-        "rate": 0.8,
-        "scored_rate": 0.9,
-        "conceded_rate": 0.9,
-        "avg_scored": 1.7,
-        "avg_conceded": 1.9
-      },
-      "away_form": {
-        "played": 10,
-        "btts": 8,
-        "rate": 0.8,
-        "scored_rate": 0.9,
-        "conceded_rate": 0.9,
-        "avg_scored": 1.2,
-        "avg_conceded": 1.2
-      },
-      "home_home_form": {
-        "played": 10,
-        "btts": 5,
-        "rate": 0.5,
-        "scored_rate": 0.8,
-        "conceded_rate": 0.7,
-        "avg_scored": 1.4,
-        "avg_conceded": 1.9
-      },
-      "away_away_form": {
-        "played": 10,
-        "btts": 8,
-        "rate": 0.8,
-        "scored_rate": 0.9,
-        "conceded_rate": 0.9,
-        "avg_scored": 1.9,
-        "avg_conceded": 1.3
-      }
-    },
     {
       "date": "2026-12-31",
       "time": "16:10",
@@ -147,20 +55,112 @@
         "avg_scored": 1.75,
         "avg_conceded": 2.0
       }
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:30",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "league": "ENG_1_premier-league",
+      "score": 79,
+      "selection_level": "strong",
+      "selection_label": "GÜÇLÜ ADAY",
+      "home_form": {
+        "played": 10,
+        "btts": 9,
+        "rate": 0.9,
+        "scored_rate": 1.0,
+        "conceded_rate": 0.9,
+        "avg_scored": 1.8,
+        "avg_conceded": 1.8
+      },
+      "away_form": {
+        "played": 10,
+        "btts": 6,
+        "rate": 0.6,
+        "scored_rate": 0.7,
+        "conceded_rate": 0.8,
+        "avg_scored": 1.2,
+        "avg_conceded": 1.7
+      },
+      "home_home_form": {
+        "played": 10,
+        "btts": 7,
+        "rate": 0.7,
+        "scored_rate": 0.9,
+        "conceded_rate": 0.8,
+        "avg_scored": 1.7,
+        "avg_conceded": 1.3
+      },
+      "away_away_form": {
+        "played": 10,
+        "btts": 8,
+        "rate": 0.8,
+        "scored_rate": 0.9,
+        "conceded_rate": 0.9,
+        "avg_scored": 1.9,
+        "avg_conceded": 1.9
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:00",
+      "home": "Leyton Orient",
+      "away": "Oxford United",
+      "league": "ENG_3_league-one",
+      "score": 77,
+      "selection_level": "strong",
+      "selection_label": "GÜÇLÜ ADAY",
+      "home_form": {
+        "played": 10,
+        "btts": 8,
+        "rate": 0.8,
+        "scored_rate": 0.8,
+        "conceded_rate": 1.0,
+        "avg_scored": 1.9,
+        "avg_conceded": 1.6
+      },
+      "away_form": {
+        "played": 10,
+        "btts": 7,
+        "rate": 0.7,
+        "scored_rate": 0.8,
+        "conceded_rate": 0.9,
+        "avg_scored": 2.0,
+        "avg_conceded": 1.3
+      },
+      "home_home_form": {
+        "played": 10,
+        "btts": 5,
+        "rate": 0.5,
+        "scored_rate": 0.8,
+        "conceded_rate": 0.7,
+        "avg_scored": 2.0,
+        "avg_conceded": 1.1
+      },
+      "away_away_form": {
+        "played": 10,
+        "btts": 7,
+        "rate": 0.7,
+        "scored_rate": 0.9,
+        "conceded_rate": 0.8,
+        "avg_scored": 1.5,
+        "avg_conceded": 1.2
+      }
     }
   ],
   "diagnostics": {
     "competitions_discovered": 150,
-    "matches_parsed": 32429,
-    "upcoming_fixtures": 121,
+    "matches_parsed": 32418,
+    "upcoming_fixtures": 100,
     "scan_days": 3,
     "rejected_candidates": {
-      "insufficient_history": 2,
-      "weak_btts": 95,
+      "insufficient_history": 1,
+      "weak_btts": 81,
       "weak_scoring": 1,
-      "weak_conceding": 3,
+      "weak_conceding": 2,
       "weak_venue_form": 4,
-      "below_score_threshold": 8
+      "below_score_threshold": 5
     },
     "source_errors_count": 0,
     "source_errors_sample": []
